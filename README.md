@@ -58,11 +58,11 @@ Soy un ingeniero electrónico finalizando un máster en visión artificial, con 
 ## Experiencia
 
 <details markdown="1">
-<summary><h3>▶ <b>Proyecto:</b> <em>Furgoneta K9 SCV (Smart Compact Van) en Stellantis - Vigo.</em> <sub>(👉 Clic para desplegar)</sub></h3></summary>
+<summary><h3>▶ <b>Proyecto:</b> <em> Peugeot 2008 en Stellantis - Vigo.</em> <sub>(👉 Clic para desplegar)</sub></h3></summary>
 
-**Empresa:** Instituto Tecnológico de Aragón (ITA).  
+**Empresa:** Segula Tecnologías España S.A.U..  
 **Cargo:** Flying Doc Analyst (GV).  
-**Fecha:** Febrero/2026 – Agosto/2026.  
+**Fecha:** Agosto/2026 – actualidad.  
 
 **Habilidades aplicadas:**  
 ![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
