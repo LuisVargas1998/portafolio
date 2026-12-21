@@ -67,10 +67,6 @@ Soy un ingeniero electrónico finalizando un máster en visión artificial, con 
 **Habilidades aplicadas:**  
 ![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
 
-
-**Habilidades aplicadas:**  
-![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
-
 #### Descripción del proyecto:
 El **Peugeot 2008** (y su variante **e-2008**) es un SUV compacto de Stellantis comercializado con oferta multienergía —motorizaciones térmicas (gasolina), híbridas y 100 % eléctricas. En este contexto, el trabajo se centra en las evoluciones periódicas del modelo y en los cambios introducidos de forma escalonada en las distintas ventanas  (actualizaciones de software, calibraciones, electrónica o equipamiento aplicadas progresivamente sobre la base de serie).
 
