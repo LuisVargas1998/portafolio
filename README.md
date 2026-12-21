@@ -68,15 +68,25 @@ Soy un ingeniero electrónico finalizando un máster en visión artificial, con 
 ![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
 
 
+**Habilidades aplicadas:**  
+![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
+
 #### Descripción del proyecto:
-Este consiste en la evolución técnica de la plataforma K9 hacia la nueva versión **K9 SCV (Smart Compact Van)** de Stellantis Pro One. El objetivo es desarrollar furgonetas compactas altamente funcionales, accesibles y orientadas al sector profesional, optimizando la arquitectura general y la gestión electrónica. Se prescinde de elementos no esenciales para maximizar la eficiencia y rentabilidad, asegurando la fiabilidad del software y los sistemas integrados de los vehículos producidos en la planta de Vigo.
+El **Peugeot 2008** (y su variante **e-2008**) es un SUV compacto de Stellantis comercializado con oferta multienergía —motorizaciones térmicas (gasolina), híbridas y 100 % eléctricas. En este contexto, el trabajo se centra en las evoluciones periódicas del modelo y en los cambios introducidos de forma escalonada en las distintas ventanas  (actualizaciones de software, calibraciones, electrónica o equipamiento aplicadas progresivamente sobre la base de serie).
+
+![Peugeot e-2008](assets/img/Segula/Foto1.png)  
+*Crédito: Imagen de referencia difundida vía [Groupe Legrand](https://www.groupe-legrand.fr/content/uploads/PEUGEOT_E-2008_2305STYP_063.png) (marca y derechos de origen sujetos a condiciones del titular/medio).*
 
 #### Labor como Flying Doc Analyst:
-Mi intervención directa inicia ante la detección de anomalías electrónicas o de software en el vehículo durante los procesos de auditoría y pruebas de calidad (comportamientos no adecuados o fallos en los sistemas integrados). Mis responsabilidades técnicas abarcan:
+Mi intervención comienza cuando, tras el paso por línea de unidades piloto o pequeñas series, desde el mismo momento en que un vehículo sale de línea y se evalúa cómo ha quedado, incluso si no llegó a completarla, se detectan fallos electrónicos o de software (incluidos los ligados a nuevas evoluciones y mejoras de cada ventana de despliegue). No depende de una auditoría formal: entra en juego en cuanto aparece el primer defecto detectable. A partir de ese punto, mantengo el mismo ciclo de diagnóstico y resolución en planta:
 
-*   **Diagnóstico y recolección de datos:** instrumentación del vehículo y realización de grabaciones de tramas y señales en el bus CAN mediante el uso de dataloggers analizados con software especializado (como Muxlog y CanAlyser). Extraigo y recopilo la información del estado del coche, analizando tanto la configuración general del vehículo (DOVE) como la parametrización específica de las centralitas involucradas (*variant coding*).
-*   **Análisis y documentación:** análisis de primer nivel de las trazas de red y registro técnico del fallo a través de soporte multimedia para documentar con precisión el error. Posteriormente, gestiono el escalado de la información hacia los equipos de desarrollo de las ECUs correspondientes o mediante plataformas centralizadas de ingeniería para análisis de nivel superior.
-*   **Intervención en sistemas electrónicos y calibración:** aplicación de modificaciones y actualizaciones directas sobre la arquitectura electrónica bajo petición. Esto incluye la carga de nuevas versiones de software o calibraciones en unidades de control (como BSI, CMB, etc.), la carga de configuraciones masivas (*dotes*) y la modificación manual de mnemónicos para la validación de pruebas en planta.
+-   **Diagnóstico y recolección de datos:** comprensión y verificación del defecto reportado por el auditor, extracción de la configuración del vehículo, instrumentación del mismo y grabación del tráfico en las redes CAN mediante grabadores especializados.
+-   **Análisis y documentación:** análisis de las grabaciones obtenidas para determinar en primera instancia una posible causa raíz. Escalado del defecto al proveedor responsable de su resolución, adjuntando toda la información y trazas recopiladas desde fábrica para facilitar su tratamiento.
+-   **Validación e implementación de soluciones:** aplicación en el vehículo de las soluciones o contramedidas propuestas por el proveedor, evaluando su comportamiento y aportando *feedback* sobre el resultado obtenido tanto en una unidad específica como en un conjunto de vehículos.
+
+![Trabajo en vehículo](assets/img/Segula/Foto2.jpeg)
+
+</details>
 
 
 </details>
