@@ -67,14 +67,9 @@ Soy un ingeniero electrónico finalizando un máster en visión artificial, con 
 **Habilidades aplicadas:**  
 ![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
 
-![K9 SCV Stellantis](/assets/img/ITA/Foto1.jpg)
-*Nota: Fotografía tomada de la página web oficial de Stellantis.*
 
 #### Descripción del proyecto:
 Este consiste en la evolución técnica de la plataforma K9 hacia la nueva versión **K9 SCV (Smart Compact Van)** de Stellantis Pro One. El objetivo es desarrollar furgonetas compactas altamente funcionales, accesibles y orientadas al sector profesional, optimizando la arquitectura general y la gestión electrónica. Se prescinde de elementos no esenciales para maximizar la eficiencia y rentabilidad, asegurando la fiabilidad del software y los sistemas integrados de los vehículos producidos en la planta de Vigo.
-
-![Trabajo en vehículo](/assets/img/ITA/Foto2.jpg)
-*Nota: Fotografía tomada de la página web oficial de Stellantis.*
 
 #### Labor como Flying Doc Analyst:
 Mi intervención directa inicia ante la detección de anomalías electrónicas o de software en el vehículo durante los procesos de auditoría y pruebas de calidad (comportamientos no adecuados o fallos en los sistemas integrados). Mis responsabilidades técnicas abarcan:
@@ -83,12 +78,10 @@ Mi intervención directa inicia ante la detección de anomalías electrónicas o
 *   **Análisis y documentación:** análisis de primer nivel de las trazas de red y registro técnico del fallo a través de soporte multimedia para documentar con precisión el error. Posteriormente, gestiono el escalado de la información hacia los equipos de desarrollo de las ECUs correspondientes o mediante plataformas centralizadas de ingeniería para análisis de nivel superior.
 *   **Intervención en sistemas electrónicos y calibración:** aplicación de modificaciones y actualizaciones directas sobre la arquitectura electrónica bajo petición. Esto incluye la carga de nuevas versiones de software o calibraciones en unidades de control (como BSI, CMB, etc.), la carga de configuraciones masivas (*dotes*) y la modificación manual de mnemónicos para la validación de pruebas en planta.
 
-![Trabajo en vehículo](/assets/img/ITA/foto_Diagnostico_K9_SCV.jpeg)
 
 </details>
 
 <br>
-
 <details markdown="1">
 <summary><h3>▶ <b>Proyecto:</b> <em>Furgoneta K9 SCV (Smart Compact Van) en Stellantis - Vigo.</em> <sub>(👉 Clic para desplegar)</sub></h3></summary>
 
@@ -99,14 +92,11 @@ Mi intervención directa inicia ante la detección de anomalías electrónicas o
 **Habilidades aplicadas:**  
 ![DiagAlyser](https://img.shields.io/badge/DiagAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![CanAlyser](https://img.shields.io/badge/CanAlyser-0076A8?style=for-the-badge&logoColor=white&color=blue) ![Identification Vehicle](https://img.shields.io/badge/Identification_Vehicle-0076A8?style=for-the-badge&logoColor=white&color=blue)
 
-![K9 SCV Stellantis](/assets/img/ITA/Foto1.jpg)
-*Nota: Fotografía tomada de la página web oficial de Stellantis.*
-
 #### Descripción del proyecto:
 Consiste en la evolución de la plataforma K9 hacia la nueva versión **K9 SCV (Smart Compact Van)** de Stellantis Pro One, desarrollada para las marcas **FIAT, Peugeot, Citroën y Opel**. El proyecto responde al contexto actual del transporte profesional (como el reparto de última milla), ofreciendo una furgoneta compacta económicamente más accesible. Su enfoque optimiza los costes conservando únicamente el equipamiento esencial, pero manteniendo en todo momento los estándares de calidad, seguridad y fiabilidad propios de Stellantis en la planta de Vigo.
 
-![Trabajo en vehículo](/assets/img/ITA/Foto2.jpg)
-*Nota: Fotografía tomada de la página web oficial de Stellantis.*
+![K9 SCV Stellantis](/assets/img/ITA/Foto1.webp)
+*Crédito: Imagen de prensa difundida vía [Prensa Ibérica](https://estaticos-cdn.prensaiberica.es/clip/b8577b86-5713-4bf2-9d7c-872007d6a8fb_alta-libre-aspect-ratio_default_0_x847y317.webp) (origen/autoría sujeta a condiciones de uso editorial del medio).*
 
 #### Labor como Flying Doc Analyst:
 Mi intervención comienza cuando, tras una auditoría, se detectan fallos de funcionalidad de tipo electrónico o de software en el vehículo. A partir de ese punto, gestiono el ciclo de resolución en planta:
